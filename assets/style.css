@@ -1,0 +1,126 @@
+/* ======= BODY & BACKGROUND ======= */
+body {
+    position: relative;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    color: #6a533f; /* coklat abu lembut, nyaman dibaca */
+    background: linear-gradient(135deg, #f5e6d7, #d6c3b1, #fefcf9);
+    /* coklat pastel gradasi lembut */
+    overflow-x: hidden;
+}
+
+/* Overlay putih kabur lembut */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    pointer-events: none;
+    background: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    z-index: 0;
+}
+
+/* ======= NAVBAR ======= */
+.bg-pink {
+    position: relative;
+    background: linear-gradient(90deg, #d6c3b1, #f5e6d7);
+    box-shadow: 0 4px 12px rgba(214, 195, 177, 0.4);
+    transition: background 0.3s ease;
+    z-index: 1;
+}
+
+.bg-pink:hover {
+    background: linear-gradient(90deg, #f5e6d7, #d6c3b1);
+}
+
+.navbar-pink .nav-link {
+    color: #8b6f52;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.navbar-pink .nav-link:hover {
+    color: #bba68a;
+}
+
+/* ======= BUTTONS ======= */
+.btn-add, .btn-edit, .btn-delete {
+    background: linear-gradient(45deg, #d6c3b1, #f5e6d7);
+    color: #6a533f !important;
+    border: none;
+    border-radius: 14px;
+    padding: 10px 22px;
+    font-weight: 700;
+    box-shadow: 0 6px 14px rgba(214, 195, 177, 0.4);
+    transition: background 0.4s ease, transform 0.3s ease;
+    cursor: pointer;
+    text-shadow: 0 0 4px rgba(255,255,255,0.7);
+}
+
+.btn-add:hover, .btn-edit:hover, .btn-delete:hover {
+    background: linear-gradient(45deg, #f5e6d7, #d6c3b1);
+    color: #4a3d2a !important;
+    transform: scale(1.1);
+}
+
+/* ======= FORM ======= */
+form label {
+    font-weight: 600;
+    color: #9a8161;
+}
+
+form input, form textarea {
+    border-radius: 14px;
+    border: 1.5px solid #d9cbb8;
+    padding: 12px;
+    background: #fff9f3;
+    color: #6a533f;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+}
+
+form input:focus, form textarea:focus {
+    border-color: #bba68a;
+    outline: none;
+    box-shadow: 0 0 12px rgba(187, 166, 138, 0.5);
+}
+
+/* ======= CARD ======= */
+.card {
+    position: relative;
+    border-radius: 18px;
+    background: rgba(255, 250, 244, 0.95);
+    box-shadow: 0 10px 20px rgba(214, 195, 177, 0.3);
+    margin-bottom: 24px;
+    padding: 20px;
+    backdrop-filter: saturate(180%) blur(20px);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    animation: fadeScaleIn 0.5s ease forwards;
+    opacity: 0;
+    transform: scale(0.95);
+    z-index: 1;
+}
+
+@keyframes fadeScaleIn {
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* ======= TEXT ======= */
+body, p, small {
+    color: #6a533f;
+    line-height: 1.6;
+}
+
+/* ======= CONTAINER ======= */
+.container {
+    margin-bottom: 40px;
+    position: relative;
+    z-index: 1;
+}
